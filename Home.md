@@ -29,7 +29,7 @@ Welcome to the Electronic-Gimbal wiki!
   - Use PTZ control over second SDI (using BMD SDI ardu shield)
   - Use rPi/VoCore2/other for controlling cam
   - Use SimpleBGC for easy setup & driving of motors (use on-board accelero for up/down detection)
-  - Do power + control signals with modified battery grip (plug & play: only connect grip + HDMI)
+  - Use modified battery grip for power + control signals (plug & play: only connect grip + HDMI)
 - Todo:
   - Check delay of joystick-MCU-Shield-SDI-Shield-MCU-motor (alternatives: use RS485 over XLR or ethernet)
   - Check usability of rPi/VoCore2/other vs embedded
