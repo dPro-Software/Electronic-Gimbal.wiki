@@ -28,7 +28,7 @@ Welcome to the Electronic-Gimbal wiki!
 - Possibilities:
   - Use PTZ control over second SDI (using BMD SDI ardu shield)
   - Use rPi/VoCore2/other for controlling cam
-  - Use SimpleBGC for easy setup & driving of motors
+  - Use SimpleBGC for easy setup & driving of motors (use on-board accelero for up/down detection)
   - Do power + control signals with modified battery grip (plug & play: only connect grip + HDMI)
 - Todo:
   - Check delay of joystick-MCU-Shield-SDI-Shield-MCU-motor (alternatives: use RS485 over XLR or ethernet)
@@ -40,16 +40,6 @@ Welcome to the Electronic-Gimbal wiki!
 
 **Possible topology**
 
-(PowerCon + 2x SDI)
-* BMD Ardu shield _-> UART/I2C_
-* PSU 12V _-> 12V_
-
-(12V + SDI + UART/I2C)
-* Yaw motor + BGC + tilt motor
-
-(8V + SDI + UART/I2C)
-* BMD HDMI-SDI _-> HDMI_
-* rPi/other _-> USB_
-
-(HDMI + USB + PWR)
-* Sony a7
+| In: PowerCon + Cam SDI + Prg SDI                   |                     | In: 12V + SDI + UART/I2C |                 | In: 8V + SDI + UART/I2C | |
+| -------------------------------------------------- | :-----------------: | ------------------------ | :-------------: | -------------------------------------------------- | -------------------------------------------------- |
+| BMD Ardu shield (out: UART/I2C)<br/>PSU (out: 12V) | Yaw<br />motor<br/> | U-bracket + BGC          | Tilt<br/>motor<br/>| BMD HDMI-SDI (out: HDMI)<br/>VoCore2 (out: USB) | _a7III_<br/>Tele |
