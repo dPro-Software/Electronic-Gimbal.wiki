@@ -2,6 +2,8 @@ Welcome to the Electronic-Gimbal wiki!
 
 # Functional requirements
  - Rotate camera around two axes.
+ - Wired control of PT(Z), focus, iris, ISO
+ - Output SDI
 
 # Quality requirements
 
