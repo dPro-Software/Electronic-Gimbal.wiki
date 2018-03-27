@@ -16,9 +16,9 @@ Welcome to the Electronic-Gimbal wiki!
   - BeStableCam HORIZON H4/H6
   - DYS Summer Air/Saga
 - Todo:
+  - Make mock-up with StormBGC with simple motors + joystick
   - Check distance between COG & extremities of body
   - Find a way to buy parts separately (no need for imu, batteries, joystick, wireless, ...)
-  - Make mock-up with StormBGC with simple motors + joystick
 
 **Signaling**
 - Response time for rotation commands must be < 20ms (debatable, maybe test this in simulator)
@@ -42,4 +42,4 @@ Welcome to the Electronic-Gimbal wiki!
 
 | In: PowerCon + Cam SDI + Prg SDI                   |                     | In: 12V + SDI + UART/I2C |                 | In: 8V + SDI + UART/I2C | |
 | -------------------------------------------------- | :-----------------: | ------------------------ | :-------------: | -------------------------------------------------- | -------------------------------------------------- |
-| BMD Ardu shield (out: UART/I2C)<br/>PSU (out: 12V) | Yaw<br />motor<br/> | U-bracket + BGC          | Tilt<br/>motor<br/>| BMD HDMI-SDI (out: HDMI)<br/>VoCore2 (out: USB) | _a7III_<br/>Tele |
+| BMD Ardu shield (out: UART/I2C)<br/>PSU (out: 12V) | Yaw<br />motor<br/> | U-bracket + BGC          | Tilt<br/>motor<br/>| BMD HDMI-SDI (out: HDMI)<br/>VoCore2 (out: USB) | _a7_ III<br/>Tele |
