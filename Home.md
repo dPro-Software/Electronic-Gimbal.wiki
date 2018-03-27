@@ -18,6 +18,7 @@ Welcome to the Electronic-Gimbal wiki!
 - Todo:
   - Check distance COG-extremities of body
   - Find a way to buy parts separately (no need for imu, batteries, joystick, wireless, ...)
+  - Make mock-up with StormBGC with simple motors + joystick
 
 **Signaling**
 - Response time for rotation commands must be < 20ms (debatable, maybe test this in simulator)
@@ -31,7 +32,7 @@ Welcome to the Electronic-Gimbal wiki!
 - Todo:
   - Check delay of joystick-MCU-Ethernet-MCU-motor (alternative: use RS485 over XLR)
   - Check usability of rPi/other vs embedded
+  - Find pinout of batterygrip
   - Check controlling over USB (see RM-VPR1, NW-870, battery grip)
   - Check libgphoto2 with rPi/other vor controlling over USB
-  - Check 
   - Find a lens motor for focus/zoom
