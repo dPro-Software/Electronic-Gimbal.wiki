@@ -33,6 +33,6 @@ Welcome to the Electronic-Gimbal wiki!
   - Check delay of joystick-MCU-Ethernet-MCU-motor (alternative: use RS485 over XLR)
   - Check usability of rPi/other vs embedded
   - Find pinout of batterygrip
-  - Check controlling over USB (see RM-VPR1, NW-870, battery grip)
+  - Check controlling over USB (see RM-VPR1, NW-870, MK-A7IIR)
   - Check libgphoto2 with rPi/other vor controlling over USB
   - Find a lens motor for focus/zoom
