@@ -36,3 +36,19 @@ Welcome to the Electronic-Gimbal wiki!
   - Check controlling over USB (see RM-VPR1, NW-870, MK-A7IIR)
   - Check libgphoto2 with rPi/other vor controlling over USB
   - Find a lens motor for focus/zoom
+
+**Possible topology**
+
+(PowerCon + 2x SDI)
+* BMD Ardu shield _-> UART_
+* PSU 12V _-> 12V_
+
+(12V + SDI + UART)
+* Yaw motor + BGC + tilt motor
+
+(8V + SDI + UART)
+* BMD H* DMI-SDI _-> HDMI_
+* rPi/other _-> USB_
+
+(HDMI + USB + PWR)
+* Sony a7
