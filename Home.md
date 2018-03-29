@@ -45,7 +45,7 @@ Welcome to the Electronic-Gimbal wiki!
   - Alternative: Use SimpleBGC firmware for easy setup & driving of motors 
 
 > **Todo**
-> - [ ] Check delay of joystick-MCU-Shield-SDI-Shield-MCU-motor (BMD SDI shield useable?)
+> - [ ] Check delay of joystick-MCU-SDI-MCU-motor (BMD SDI shield usable?)
 >   - [ ] Alternatives: use Ethernet or RS485 over XLR
 > - [ ] Check usability of rPi/VoCore2/other vs embedded
 > - [ ] Find pinout of batterygrip (USB available?)
