@@ -31,7 +31,7 @@ Welcome to the Electronic-Gimbal wiki!
 **Quality requirements**
 
 - [ ] ‼️ Video delay <100ms
-- [ ] Response time for rotation commands must be < 20ms (debatable, maybe test this in simulator)
+- [ ] Response time for rotation commands must be < 20ms (debatable, maybe simulate this)
 - [x] Signals must be able to travel 100m
 - [x] Support control of 30 units over the same transport medium.
 - [ ] Documentation of the control protocol for maximum interoperability.
