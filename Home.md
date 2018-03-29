@@ -42,4 +42,4 @@ Welcome to the Electronic-Gimbal wiki!
 
 | In: PowerCon +<br/>Cam SDI + Prg SDI               |                     | In: 12V + SDI + UART/I2C |                 | In: 8V + SDI + UART/I2C | |
 | -------------------------------------------------- | :-----------------: | ------------------------ | :-------------: | -------------------------------------------------- | -------------------------------------------------- |
-| BMD Ardu shield (out: UART/I2C)<br/>PSU (out: 12V) | Yaw<br />motor<br/> | U-bracket + BGC          | Tilt<br/>motor<br/>| BMD HDMI-SDI (out: HDMI)<br/>VoCore2 (out: USB) | _a7_ III<br/>Tele |
+| BMD Ardu shield<br/>(out: UART/I2C)<br/>PSU (out: 12V) | Yaw<br />motor<br/> | U-bracket + BGC          | Tilt<br/>motor<br/>| BMD HDMI-SDI<br/>(out: HDMI)<br/>VoCore2 (out: USB) | _a7_ III<br/>Tele |
